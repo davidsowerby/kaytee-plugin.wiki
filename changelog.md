@@ -6,6 +6,7 @@
 
 ## Summary
 
+- Added mergeToMaster task
 - Updated uk.q3c.build:changelog:0.4.10.30
 - Updated changelog to 0.4.9.29
 - Updated changelog to 0.4.8.28
@@ -15,6 +16,11 @@
    None
 
 ## Detail
+
+Added mergeToMaster task
+
+
+---
 
 Updated uk.q3c.build:changelog:0.4.10.30
 
