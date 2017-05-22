@@ -7,6 +7,24 @@
 ## Summary
 
 - Added mergeToMaster task
+
+
+## Issues closed
+   None
+
+## Detail
+
+Added mergeToMaster task
+
+
+---
+---
+
+# [0.8.0.41](https://github.com/davidsowerby/simplycd-lifecycle/tree/0.8.0.41) (2017-05-20)
+
+## Summary
+
+- Added mergeToMaster task
 - Updated uk.q3c.build:changelog:0.4.10.30
 - Updated changelog to 0.4.9.29
 - Updated changelog to 0.4.8.28
