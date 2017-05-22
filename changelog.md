@@ -2,7 +2,7 @@
 # Change Log for simplycd-lifecycle
 
 
-# [0.8.0.41](https://github.com/davidsowerby/simplycd-lifecycle/tree/0.8.0.41) (2017-05-20)
+# [0.9.0.42](https://github.com/davidsowerby/simplycd-lifecycle/tree/0.9.0.42) (2017-05-22)
 
 ## Summary
 
