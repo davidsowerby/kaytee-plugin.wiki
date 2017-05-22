@@ -6,7 +6,7 @@
 
 ## Summary
 
-- Added mergeToMaster task
+- PrepareBintray task added
 
 
 ## Issues closed
@@ -14,7 +14,7 @@
 
 ## Detail
 
-Added mergeToMaster task
+PrepareBintray task added
 
 
 ---
