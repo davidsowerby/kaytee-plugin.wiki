@@ -2,6 +2,30 @@
 # Change Log for kaytee-plugin
 
 
+# [0.18.1.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.1.0) (2017-08-30)
+
+## Summary
+
+- Fix [69](https://github.com/davidsowerby/kaytee-plugin/issues/69) Missing Bintray config from build.gradle
+
+
+## Issues closed
+
+### Fixes
+- [69](https://github.com/davidsowerby/kaytee-plugin/issues/69) Bintray upload had failed, although from CLI reported success
+ 
+
+
+## Detail
+
+Fix [69](https://github.com/davidsowerby/kaytee-plugin/issues/69) Missing Bintray config from build.gradle
+
+See [68](https://github.com/davidsowerby/kaytee-plugin/issues/68) Failing test ignored pending fix
+
+
+---
+---
+
 # [0.0.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.0.0.0) (2017-08-27)
 
 ## Summary
