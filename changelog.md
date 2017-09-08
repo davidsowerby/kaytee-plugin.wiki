@@ -2,7 +2,32 @@
 # Change Log for kaytee-plugin
 
 
-# [0.18.4.1](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-08)
+# [0.18.5.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-08)
+
+## Summary
+
+- Fix [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) VersionCheck works with previously failing consumer app
+
+
+## Issues closed
+
+### Fixes
+- [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) Jackson error exporting config 
+ 
+
+
+## Detail
+
+Fix [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) VersionCheck works with previously failing consumer app
+
+Attempted to fix by including the Jackson Kotlin library, but that had no effect (it has been left in the build however)
+An ObjectMapper was generating JSON output for `DefaultGitRemoteConfiguration` to a string, but that string was not being used - it was previously there for debugging.  Removed the offending code as it is not used, not worth trying to fix it
+
+
+---
+---
+
+# [0.18.4.1](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.4.1) (2017-09-08)
 
 ## Summary
 
@@ -535,28 +560,6 @@ Corrected version number
 ---
 
 Fix [19](https://github.com/davidsowerby/kaytee-plugin/issues/19) GitPlus configuration validated during execution of AfterEvaluationAction
-
-
----
----
-
-# [0.9.19.63](https://github.com/davidsowerby/kaytee-plugin/tree/0.9.19.63) (2017-05-31)
-
-## Summary
-
-- Fix [23](https://github.com/davidsowerby/kaytee-plugin/issues/23) MergeToMaster is an optional step
-
-
-## Issues closed
-
-### Enhancements
-- [23](https://github.com/davidsowerby/kaytee-plugin/issues/23) MergeToMaster to be optional
- 
-
-
-## Detail
-
-Fix [23](https://github.com/davidsowerby/kaytee-plugin/issues/23) MergeToMaster is an optional step
 
 
 ---
