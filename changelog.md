@@ -2,7 +2,53 @@
 # Change Log for kaytee-plugin
 
 
-# [0.18.5.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-08)
+# [0.18.8.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-11)
+
+## Summary
+
+- Fix [60](https://github.com/davidsowerby/kaytee-plugin/issues/60) Test uses temp directory
+- Fix [74](https://github.com/davidsowerby/kaytee-plugin/issues/74) Test was incorrectly expecting File properties, reference file corrected
+- See [74](https://github.com/davidsowerby/kaytee-plugin/issues/74) ConfigWriter was exporting new instance of KayTeeExtension every time, instead of configured instance.
+- Fix [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) Second attempt to fix, using Gson now to export config to Json, avoiding Jackson conflict
+
+
+## Issues closed
+
+### Fixes
+- [60](https://github.com/davidsowerby/kaytee-plugin/issues/60) KayTee build: Unit Test failed
+- [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) Jackson error exporting config 
+- [74](https://github.com/davidsowerby/kaytee-plugin/issues/74) KayTee build: Unit Test failed
+ 
+
+
+## Detail
+
+Fix [60](https://github.com/davidsowerby/kaytee-plugin/issues/60) Test uses temp directory
+
+
+---
+
+Fix [74](https://github.com/davidsowerby/kaytee-plugin/issues/74) Test was incorrectly expecting File properties, reference file corrected
+
+
+---
+
+See [74](https://github.com/davidsowerby/kaytee-plugin/issues/74) ConfigWriter was exporting new instance of KayTeeExtension every time, instead of configured instance.
+
+Extends the equals method of KayTeeExtension
+
+
+---
+
+Fix [71](https://github.com/davidsowerby/kaytee-plugin/issues/71) Second attempt to fix, using Gson now to export config to Json, avoiding Jackson conflict
+
+Changelog and GitPlus have all File instances marked as @JsonIgnore and @Transient (in addition to 'active' types).  Gson export uses exlusion strategy to ignore fields marked with @JsonIgnore
+
+
+---
+---
+
+# [0.18.5.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.5.0) (2017-09-08)
 
 ## Summary
 
@@ -483,83 +529,6 @@ Fixed lookup of TaskKey from gradle task
 ---
 
 Fix [30](https://github.com/davidsowerby/kaytee-plugin/issues/30) Removed map from KayTeeExtension - testConfig() and direct access return the same value
-
-
----
----
-
-# [0.10.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.10.0.0) (2017-06-08)
-
-## Summary
-
-- Fix [27](https://github.com/davidsowerby/kaytee-plugin/issues/27) TaskKey defined as enum with embedded Gradle Task Names.  Also Fix [13](https://github.com/davidsowerby/kaytee-plugin/issues/13) implements I18NKey
-- Updated version
-- Fix [28](https://github.com/davidsowerby/kaytee-plugin/issues/28) and Fix [29](https://github.com/davidsowerby/kaytee-plugin/issues/29) Delegate project config as separate config object
-- Fix [26](https://github.com/davidsowerby/kaytee-plugin/issues/26) Added BINTRAY_UPLOAD to TaskNames, renamed GENERATE_CONFIG_TASK_NAME to EXTRACT_CONFIG_TASK_NAME
-- Fix [7](https://github.com/davidsowerby/kaytee-plugin/issues/7) TestSets created only for those test groups enabled in main configuration.
-- Fix [25](https://github.com/davidsowerby/kaytee-plugin/issues/25) Thresholds closure added to GroupConfig
-- Corrected version number
-- Fix [19](https://github.com/davidsowerby/kaytee-plugin/issues/19) GitPlus configuration validated during execution of AfterEvaluationAction
-
-
-## Issues closed
-
-### Fixes
-- [26](https://github.com/davidsowerby/kaytee-plugin/issues/26) BintrayUpload missing from TaskNames
- 
-
-### Quality
-- [19](https://github.com/davidsowerby/kaytee-plugin/issues/19) Add configuration.validate() calls to AfterEvaluateAction
- 
-
-### Tasks
-- [25](https://github.com/davidsowerby/kaytee-plugin/issues/25) GroupConfig needs thresholds closure
-- [27](https://github.com/davidsowerby/kaytee-plugin/issues/27) Define TaskKey as enum
-- [28](https://github.com/davidsowerby/kaytee-plugin/issues/28) Configuration - allow to specify delegate project commit and branch
-- [29](https://github.com/davidsowerby/kaytee-plugin/issues/29) Change 'external' to 'delegated' in config
- 
-
-
-## Detail
-
-Fix [27](https://github.com/davidsowerby/kaytee-plugin/issues/27) TaskKey defined as enum with embedded Gradle Task Names.  Also Fix [13](https://github.com/davidsowerby/kaytee-plugin/issues/13) implements I18NKey
-
-Version numbering moved to new scheme (last digit is non-code change)
-
-
----
-
-Updated version
-
-
----
-
-Fix [28](https://github.com/davidsowerby/kaytee-plugin/issues/28) and Fix [29](https://github.com/davidsowerby/kaytee-plugin/issues/29) Delegate project config as separate config object
-
-
----
-
-Fix [26](https://github.com/davidsowerby/kaytee-plugin/issues/26) Added BINTRAY_UPLOAD to TaskNames, renamed GENERATE_CONFIG_TASK_NAME to EXTRACT_CONFIG_TASK_NAME
-
-
----
-
-Fix [7](https://github.com/davidsowerby/kaytee-plugin/issues/7) TestSets created only for those test groups enabled in main configuration.
-
-
----
-
-Fix [25](https://github.com/davidsowerby/kaytee-plugin/issues/25) Thresholds closure added to GroupConfig
-
-
----
-
-Corrected version number
-
-
----
-
-Fix [19](https://github.com/davidsowerby/kaytee-plugin/issues/19) GitPlus configuration validated during execution of AfterEvaluationAction
 
 
 ---
