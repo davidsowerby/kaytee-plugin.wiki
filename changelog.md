@@ -6,13 +6,23 @@
 
 ## Summary
 
+- Fix [76](https://github.com/davidsowerby/kaytee-plugin/issues/76) Update kaytee-plugin for build
 - MergeToMaster calls checkoutRemoteBranch instead of checkoutBranch.
 
 
 ## Issues closed
-   None
+
+### Fixes
+- [76](https://github.com/davidsowerby/kaytee-plugin/issues/76) KayTee build: Merge to Master failed
+ 
+
 
 ## Detail
+
+Fix [76](https://github.com/davidsowerby/kaytee-plugin/issues/76) Update kaytee-plugin for build
+
+
+---
 
 MergeToMaster calls checkoutRemoteBranch instead of checkoutBranch.
 
