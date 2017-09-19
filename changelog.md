@@ -2,7 +2,27 @@
 # Change Log for kaytee-plugin
 
 
-# [0.18.8.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-11)
+# [0.18.9.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-19)
+
+## Summary
+
+- MergeToMaster calls checkoutRemoteBranch instead of checkoutBranch.
+
+
+## Issues closed
+   None
+
+## Detail
+
+MergeToMaster calls checkoutRemoteBranch instead of checkoutBranch.
+
+Previously, the master branch was created by the kaytee-agent during preparation
+
+
+---
+---
+
+# [0.18.8.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.8.0) (2017-09-11)
 
 ## Summary
 
@@ -465,70 +485,6 @@ Added Version_Check to TaskKey
 ---
 
 Fixed issue with KayteeVersion being activated before KayTee configuration has been evaluated.
-
-
----
----
-
-# [0.11.3.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.11.3.0) (2017-06-14)
-
-## Summary
-
-- Fix [36](https://github.com/davidsowerby/kaytee-plugin/issues/36) VersionCheck task added
-- Fix [31](https://github.com/davidsowerby/kaytee-plugin/issues/31) Local_Publish renamed Publish_to_Local
-- Fix [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) Bintray default licence set to 'Apache 2.0'
-- TaskKey isTestKey() added, testTasks is static property rather than method
-- Fixed lookup of TaskKey from gradle task
-- Fix [30](https://github.com/davidsowerby/kaytee-plugin/issues/30) Removed map from KayTeeExtension - testConfig() and direct access return the same value
-
-
-## Issues closed
-
-### Fixes
-- [30](https://github.com/davidsowerby/kaytee-plugin/issues/30) Configuration inconsistency in GroupConfigs
- 
-
-### Quality
-- [31](https://github.com/davidsowerby/kaytee-plugin/issues/31) Rename Local_Publish task
- 
-
-### Enhancements
-- [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) GitPlus failed Bintray step with missing licence field
- 
-
-### Tasks
-- [36](https://github.com/davidsowerby/kaytee-plugin/issues/36) Additional task: versionCheck
- 
-
-
-## Detail
-
-Fix [36](https://github.com/davidsowerby/kaytee-plugin/issues/36) VersionCheck task added
-
-
----
-
-Fix [31](https://github.com/davidsowerby/kaytee-plugin/issues/31) Local_Publish renamed Publish_to_Local
-
-
----
-
-Fix [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) Bintray default licence set to 'Apache 2.0'
-
-
----
-
-TaskKey isTestKey() added, testTasks is static property rather than method
-
-
----
-
-Fixed lookup of TaskKey from gradle task
-
-
----
-
-Fix [30](https://github.com/davidsowerby/kaytee-plugin/issues/30) Removed map from KayTeeExtension - testConfig() and direct access return the same value
 
 
 ---
