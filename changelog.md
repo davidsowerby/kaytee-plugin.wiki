@@ -2,7 +2,25 @@
 # Change Log for kaytee-plugin
 
 
-# [0.18.9.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-19)
+# [0.18.10.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-26)
+
+## Summary
+
+- Changelog to 0.7.0.0, enabling use of stored issue records to reduce changelog creation time
+
+
+## Issues closed
+   None
+
+## Detail
+
+Changelog to 0.7.0.0, enabling use of stored issue records to reduce changelog creation time
+
+
+---
+---
+
+# [0.18.9.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.9.0) (2017-09-19)
 
 ## Summary
 
@@ -410,91 +428,6 @@ Fix [44](https://github.com/davidsowerby/kaytee-plugin/issues/44) Default code c
 ---
 
 Fix [43](https://github.com/davidsowerby/kaytee-plugin/issues/43) TagTaskDelegate - moved prepare() call to the @TaskAction method.  Configuration for GitPlus not available during Task construction
-
-
----
----
-
-# [0.12.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.12.0.0) (2017-06-17)
-
-## Summary
-
-- Fix [33](https://github.com/davidsowerby/kaytee-plugin/issues/33) Logging had actually been corrected previously.  Updated version to 0.12.0.0
-- Fix [32](https://github.com/davidsowerby/kaytee-plugin/issues/32) Validation added for all properties of DelegateProjectConfig.  validate() called at end of AfterEvaluateAction
-- Fix [41](https://github.com/davidsowerby/kaytee-plugin/issues/41) KayTeePlugin.RERUN flag set when already tagged.  This used by `TagTask` introduced in [39](https://github.com/davidsowerby/kaytee-plugin/issues/39)
-- Fix [39](https://github.com/davidsowerby/kaytee-plugin/issues/39) Tagging with version is now a separate task, imaginatively called 'tag'
-- Fix [40](https://github.com/davidsowerby/kaytee-plugin/issues/40) HEAD commit id captures at pluing.apply(), removing need for CreateBuildInfo and KayTeeVersion to access Git
-- Fix [42](https://github.com/davidsowerby/kaytee-plugin/issues/42) Logging improved in VersionCheckTaskDelegate and CreateBuildInfoTask
-- Fix [38](https://github.com/davidsowerby/kaytee-plugin/issues/38) Tags without '.' are returned unchanged by baseVersionFromFullVersion()
-- Added Version_Check to TaskKey
-- Fixed issue with KayteeVersion being activated before KayTee configuration has been evaluated.
-
-
-## Issues closed
-
-### Fixes
-- [38](https://github.com/davidsowerby/kaytee-plugin/issues/38) VersionCheck fails when there is no full stop in tag name
-- [41](https://github.com/davidsowerby/kaytee-plugin/issues/41) Tagging fails on re-run
- 
-
-### Quality
-- [33](https://github.com/davidsowerby/kaytee-plugin/issues/33) Logging scope
- 
-
-### Enhancements
-- [40](https://github.com/davidsowerby/kaytee-plugin/issues/40) Reduce Git access by evaluating just once
-- [42](https://github.com/davidsowerby/kaytee-plugin/issues/42) Log (lifecycle) version check OK
- 
-
-### Tasks
-- [32](https://github.com/davidsowerby/kaytee-plugin/issues/32) Add to validation - delegate must have commit id
-- [39](https://github.com/davidsowerby/kaytee-plugin/issues/39) Separate tagging from BuildInfo
- 
-
-
-## Detail
-
-Fix [33](https://github.com/davidsowerby/kaytee-plugin/issues/33) Logging had actually been corrected previously.  Updated version to 0.12.0.0
-
-
----
-
-Fix [32](https://github.com/davidsowerby/kaytee-plugin/issues/32) Validation added for all properties of DelegateProjectConfig.  validate() called at end of AfterEvaluateAction
-
-
----
-
-Fix [41](https://github.com/davidsowerby/kaytee-plugin/issues/41) KayTeePlugin.RERUN flag set when already tagged.  This used by `TagTask` introduced in [39](https://github.com/davidsowerby/kaytee-plugin/issues/39)
-
-
----
-
-Fix [39](https://github.com/davidsowerby/kaytee-plugin/issues/39) Tagging with version is now a separate task, imaginatively called 'tag'
-
-
----
-
-Fix [40](https://github.com/davidsowerby/kaytee-plugin/issues/40) HEAD commit id captures at pluing.apply(), removing need for CreateBuildInfo and KayTeeVersion to access Git
-
-
----
-
-Fix [42](https://github.com/davidsowerby/kaytee-plugin/issues/42) Logging improved in VersionCheckTaskDelegate and CreateBuildInfoTask
-
-
----
-
-Fix [38](https://github.com/davidsowerby/kaytee-plugin/issues/38) Tags without '.' are returned unchanged by baseVersionFromFullVersion()
-
-
----
-
-Added Version_Check to TaskKey
-
-
----
-
-Fixed issue with KayteeVersion being activated before KayTee configuration has been evaluated.
 
 
 ---
