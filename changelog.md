@@ -2,7 +2,41 @@
 # Change Log for kaytee-plugin
 
 
-# [0.18.10.0](https://github.com/davidsowerby/kaytee-plugin/tree/develop) (2017-09-26)
+# [0.19.1.0](https://github.com/davidsowerby/kaytee-plugin/tree/) (2018-03-30)
+
+## Summary
+
+- Changed method of detecting missing bintrayKey - use exception
+- Updated changelog version
+- Fix [169](https://github.com/davidsowerby/gitplus/issues/169) Fake bintrayKey added if none specified.  Logs warning that bintrayUpload will not work
+
+
+## Issues closed
+
+### Fixes
+- [169](https://github.com/davidsowerby/gitplus/issues/169) Missing Bintray key causes build fail even when not needed
+ 
+
+
+## Detail
+
+Changed method of detecting missing bintrayKey - use exception
+
+
+---
+
+Updated changelog version
+
+
+---
+
+Fix [169](https://github.com/davidsowerby/gitplus/issues/169) Fake bintrayKey added if none specified.  Logs warning that bintrayUpload will not work
+
+
+---
+---
+
+# [0.18.10.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.18.10.0) (2017-09-26)
 
 ## Summary
 
@@ -396,38 +430,6 @@ Fix [46](https://github.com/davidsowerby/kaytee-plugin/issues/46) Bintray licenc
 ---
 
 Updated changelog (for GitPlus)
-
-
----
----
-
-# [0.12.2.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.12.2.0) (2017-06-17)
-
-## Summary
-
-- Fix [44](https://github.com/davidsowerby/kaytee-plugin/issues/44) Default code coverage thresholds all set to 70
-- Fix [43](https://github.com/davidsowerby/kaytee-plugin/issues/43) TagTaskDelegate - moved prepare() call to the @TaskAction method.  Configuration for GitPlus not available during Task construction
-
-
-## Issues closed
-
-### Fixes
-- [43](https://github.com/davidsowerby/kaytee-plugin/issues/43) Build fails with 'repoUser' must be specified
- 
-
-### Tasks
-- [44](https://github.com/davidsowerby/kaytee-plugin/issues/44) Consistent defaults for thresholds
- 
-
-
-## Detail
-
-Fix [44](https://github.com/davidsowerby/kaytee-plugin/issues/44) Default code coverage thresholds all set to 70
-
-
----
-
-Fix [43](https://github.com/davidsowerby/kaytee-plugin/issues/43) TagTaskDelegate - moved prepare() call to the @TaskAction method.  Configuration for GitPlus not available during Task construction
 
 
 ---
