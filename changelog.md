@@ -2,7 +2,29 @@
 # Change Log for kaytee-plugin
 
 
-# [0.19.1.0](https://github.com/davidsowerby/kaytee-plugin/tree/) (2018-03-30)
+# [0.20.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/) (2018-03-30)
+
+## Summary
+
+- Fix [172](https://github.com/davidsowerby/gitplus/issues/172) Updated TestSetsPlugin to 1.4.4
+
+
+## Issues closed
+
+### Fixes
+- [172](https://github.com/davidsowerby/gitplus/issues/172) KayTee build: Integration Test failed
+ 
+
+
+## Detail
+
+Fix [172](https://github.com/davidsowerby/gitplus/issues/172) Updated TestSetsPlugin to 1.4.4
+
+
+---
+---
+
+# [0.19.1.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.19.1.0) (2018-03-30)
 
 ## Summary
 
@@ -368,68 +390,6 @@ changelog to 0.4.20.0 (previous commit had wrong version)
 ---
 
 changelog to 0.4.12.0
-
-
----
----
-
-# [0.12.7.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.12.7.0) (2017-06-25)
-
-## Summary
-
-- Fix [48](https://github.com/davidsowerby/kaytee-plugin/issues/48) Task bintrayConfigToJson (BintrayConfigToJsonTask) added
-- Fix [49](https://github.com/davidsowerby/kaytee-plugin/issues/49) Corrected KayTeePlugin.KAYTEE_RERUN (duplicate of KAYTEE_COMMIT_ID).
-- Fix [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) Config contains 'raiseIssueOnFail' option.  There is no 'raiseIssue' task, as failure data collated by agent
-- Fix [46](https://github.com/davidsowerby/kaytee-plugin/issues/46) Bintray licence syntax amended
-- Updated changelog (for GitPlus)
-
-
-## Issues closed
-
-### Fixes
-- [46](https://github.com/davidsowerby/kaytee-plugin/issues/46) Syntax of licence
-- [49](https://github.com/davidsowerby/kaytee-plugin/issues/49) tag task not tagging
- 
-
-### Enhancements
-- [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) GitPlus failed Bintray step with missing licence field
-- [35](https://github.com/davidsowerby/kaytee-plugin/issues/35) Log the bintray config
- 
-
-### Tasks
-- [48](https://github.com/davidsowerby/kaytee-plugin/issues/48) task to output Bintray config
- 
-
-
-## Detail
-
-Fix [48](https://github.com/davidsowerby/kaytee-plugin/issues/48) Task bintrayConfigToJson (BintrayConfigToJsonTask) added
-
-Amended order of evaluation in AfterEvaluationAction - Bintray config was not getting the version, as KayTee config shown as incomplete
-Added gitHubRepo and vcsTag values during AfterEvaluationAction
-Also Fix [35](https://github.com/davidsowerby/kaytee-plugin/issues/35) BintrayConfig is logged when in debug mode, done some time ago
-
-
----
-
-Fix [49](https://github.com/davidsowerby/kaytee-plugin/issues/49) Corrected KayTeePlugin.KAYTEE_RERUN (duplicate of KAYTEE_COMMIT_ID).
-
-Task dependency added from TagTask to VersionCheckTask, without it KAYTEE_RERUN is not set
-
-
----
-
-Fix [34](https://github.com/davidsowerby/kaytee-plugin/issues/34) Config contains 'raiseIssueOnFail' option.  There is no 'raiseIssue' task, as failure data collated by agent
-
-
----
-
-Fix [46](https://github.com/davidsowerby/kaytee-plugin/issues/46) Bintray licence syntax amended
-
-
----
-
-Updated changelog (for GitPlus)
 
 
 ---
