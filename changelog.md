@@ -2,7 +2,25 @@
 # Change Log for kaytee-plugin
 
 
-# [0.20.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/) (2018-03-30)
+# [0.20.1.0](https://github.com/davidsowerby/kaytee-plugin/tree/) (2018-03-31)
+
+## Summary
+
+- Updated changelog
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated changelog
+
+
+---
+---
+
+# [0.20.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.20.0.0) (2018-03-30)
 
 ## Summary
 
@@ -261,135 +279,6 @@ Updated q3c-util
 Fix [69](https://github.com/davidsowerby/kaytee-plugin/issues/69) Missing Bintray config from build.gradle
 
 See [68](https://github.com/davidsowerby/kaytee-plugin/issues/68) Failing test ignored pending fix
-
-
----
----
-
-# [0.0.0.0](https://github.com/davidsowerby/kaytee-plugin/tree/0.0.0.0) (2017-08-27)
-
-## Summary
-
-- Update own KayTee plugin to 0.18.0.0
-- Fix [66](https://github.com/davidsowerby/kaytee-plugin/issues/66) Reverted to setting project version during evaluation, still using VersionNumber
-- Fix [45](https://github.com/davidsowerby/kaytee-plugin/issues/45) Git hash removed from version
-- Updated krail-i18n, I18NKey moved to api package
-- Updated changelog to handle invalid issue references in commit comments
-- Fix [57](https://github.com/davidsowerby/kaytee-plugin/issues/57) Guava to 22.0
-- Fix [58](https://github.com/davidsowerby/kaytee-plugin/issues/58) KayTeePlugin.apply() does not change branch, uses current branch
-- Fix [50](https://github.com/davidsowerby/kaytee-plugin/issues/50) When kaytee plugin applied, branch is switched to kaytee if it exists, but otherwise current branch is used
-- Fix [52](https://github.com/davidsowerby/kaytee-plugin/issues/52) GroupConfig properties manual, auto, delegated replaced by TaskType
-- Fix [54](https://github.com/davidsowerby/kaytee-plugin/issues/54) publishToMavenLocal added to KayTeeExtension, default true
-- Fix [47](https://github.com/davidsowerby/kaytee-plugin/issues/47) versionTag config property moved to ReleaseConfig
-- Fix [56](https://github.com/davidsowerby/kaytee-plugin/issues/56) ChangeLog to 0.5.1.0.29039d1
-- Fix [55](https://github.com/davidsowerby/kaytee-plugin/issues/55) Tag is pushed by TagTask
-- changelog to 0.4.20.0 (previous commit had wrong version)
-- changelog to 0.4.12.0
-
-
-## Issues closed
-
-### Fixes
-- [45](https://github.com/davidsowerby/kaytee-plugin/issues/45) Master branch not present for merge
-- [50](https://github.com/davidsowerby/kaytee-plugin/issues/50) Error: "There is no kaytee branch"
-- [55](https://github.com/davidsowerby/kaytee-plugin/issues/55) Tag not pushed
-- [58](https://github.com/davidsowerby/kaytee-plugin/issues/58) Should not change branch in plugin apply
-- [66](https://github.com/davidsowerby/kaytee-plugin/issues/66) Bintray task has version at 0.0.0.0
- 
-
-### Quality
-- [52](https://github.com/davidsowerby/kaytee-plugin/issues/52) Should GroupConfig.auto be GroupConfig.gradle?
- 
-
-### Tasks
-- [47](https://github.com/davidsowerby/kaytee-plugin/issues/47) versionTag should be in release config
-- [54](https://github.com/davidsowerby/kaytee-plugin/issues/54) Option to disable publishToMavenLocal
-- [56](https://github.com/davidsowerby/kaytee-plugin/issues/56) Update changelog to 0.5.1.0.29039d1
-- [57](https://github.com/davidsowerby/kaytee-plugin/issues/57) compile 'com.google.guava:guava:22.0'
- 
-
-
-## Detail
-
-Update own KayTee plugin to 0.18.0.0
-
-And fixed test
-
-
----
-
-Fix [66](https://github.com/davidsowerby/kaytee-plugin/issues/66) Reverted to setting project version during evaluation, still using VersionNumber
-
-Also reverted task to be VersionCheckTask + Delegate.
-
-
----
-
-Fix [45](https://github.com/davidsowerby/kaytee-plugin/issues/45) Git hash removed from version
-
-Using VersionNumber from q3c-util.  This also provides some support for variable version styles (see #37) through Scheme, but the problem of transition from one Scheme to another still exists
-
-
----
-
-Updated krail-i18n, I18NKey moved to api package
-
-
----
-
-Updated changelog to handle invalid issue references in commit comments
-
-
----
-
-Fix [57](https://github.com/davidsowerby/kaytee-plugin/issues/57) Guava to 22.0
-
-
----
-
-Fix [58](https://github.com/davidsowerby/kaytee-plugin/issues/58) KayTeePlugin.apply() does not change branch, uses current branch
-
-
----
-
-Fix [50](https://github.com/davidsowerby/kaytee-plugin/issues/50) When kaytee plugin applied, branch is switched to kaytee if it exists, but otherwise current branch is used
-
-
----
-
-Fix [52](https://github.com/davidsowerby/kaytee-plugin/issues/52) GroupConfig properties manual, auto, delegated replaced by TaskType
-
-
----
-
-Fix [54](https://github.com/davidsowerby/kaytee-plugin/issues/54) publishToMavenLocal added to KayTeeExtension, default true
-
-
----
-
-Fix [47](https://github.com/davidsowerby/kaytee-plugin/issues/47) versionTag config property moved to ReleaseConfig
-
-
----
-
-Fix [56](https://github.com/davidsowerby/kaytee-plugin/issues/56) ChangeLog to 0.5.1.0.29039d1
-
-Updated plugin version in buildscript
-
-
----
-
-Fix [55](https://github.com/davidsowerby/kaytee-plugin/issues/55) Tag is pushed by TagTask
-
-
----
-
-changelog to 0.4.20.0 (previous commit had wrong version)
-
-
----
-
-changelog to 0.4.12.0
 
 
 ---
